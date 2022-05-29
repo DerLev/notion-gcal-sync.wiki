@@ -31,6 +31,8 @@ The setup of the Google Calendars API is a bit more complicated than the Notion 
 
 DONE!
 
+---
+
 ### Screenshots
 
 #### Adding project
