@@ -27,6 +27,8 @@ const dbs = {
     date: 'Date field name from notion',
     location: 'Location field name from notion',
     meetingURL: 'Meeting URL field name from notion',
+    lastEdited: 'Last edited field name from Notion',
+    gcalID: 'GCal ID field name from Notion',
     additional: {}
   },
   // end db schema
@@ -38,14 +40,16 @@ export default dbs
 
 #### Fields
 
-| Field         | Explaination                                                        | Property type | Nullable |
-|---------------|---------------------------------------------------------------------|:-------------:|:--------:|
-| `title`       | This is the title of the event                                      | title         |          |
-| `description` | The event's description *(currently not formatted correctly)*       | text          | ✅        |
-| `date`        | The start and end date of an event                                  | date          |          |
-| `location`    | The location of the event                                           | text          | ✅        |
-| `meetingURL`  | The URL of the Google Meet conference assigned to the event         | url           | ✅        |
-| `additional`  | Additional fields for this database<br>see [Notion API Reference]() | any           |          |
+| Field         | Explaination                                                        |   Property type  | Nullable |
+|---------------|---------------------------------------------------------------------|:----------------:|:--------:|
+| `title`       | This is the title of the event                                      | title            |          |
+| `description` | The event's description *(currently not formatted correctly)*       | text             | ✅        |
+| `date`        | The start and end date of an event                                  | date             |          |
+| `location`    | The location of the event                                           | text             | ✅        |
+| `meetingURL`  | The URL of the Google Meet conference assigned to the event         | url              | ✅        |
+| `lastEdited`  | The last edited time field from Notion                              | last edited time | ✅        |
+| `gcalID`      | The field where Google Calendar IDs are stored                      | text             | ✅        |
+| `additional`  | Additional fields for this database<br>see [Notion API Reference]() | any              |          |
 
 If a field is `nullable` this means that it's not required and can be disabled by replacing the string with `null`<br />
 *Example: disabling the meeting url*
@@ -58,6 +62,8 @@ const dbs = {
     date: 'Date field name from notion',
     location: 'Location field name from notion',
     meetingURL: null,
+    lastEdited: 'Last edited',
+    gcalID: 'GCal ID',
     additional: {}
   },
 }
