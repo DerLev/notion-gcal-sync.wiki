@@ -29,6 +29,7 @@ const dbs = {
     meetingURL: 'Meeting URL field name from notion',
     lastEdited: 'Last edited field name from Notion',
     gcalID: 'GCal ID field name from Notion',
+    eventEnded: 'Event ended field name from Notion',
     additional: {}
   },
   // end db schema
@@ -49,6 +50,7 @@ export default dbs
 | `meetingURL`  | The URL of the Google Meet conference assigned to the event         | url              | ✅        |
 | `lastEdited`  | The last edited time field from Notion                              | last edited time | ✅        |
 | `gcalID`      | The field where Google Calendar IDs are stored                      | text             | ✅        |
+| `eventEnded`  | This field will get checked if the event lies in the past           | checkbox         | ✅        |
 | `additional`  | Additional fields for this database<br>see [Notion API Reference]() | any              |          |
 
 If a field is `nullable` this means that it's not required and can be disabled by replacing the string with `null`<br />
@@ -64,6 +66,7 @@ const dbs = {
     meetingURL: null,
     lastEdited: 'Last edited',
     gcalID: 'GCal ID',
+    eventEnded: 'Done',
     additional: {}
   },
 }
