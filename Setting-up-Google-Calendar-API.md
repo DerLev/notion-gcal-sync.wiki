@@ -7,27 +7,24 @@ The setup of the Google Calendars API is a bit more complicated than the Notion 
 3. Open the sidebar and select `APIs & Services`, then go into the `Enabled APIs & services` menu item
 4. Click `Enable APIs and services` at the top, search for `calendar` and add the `Google Calendar API` to your project *(see [screenshot](#google-calendar-api-search-result))*
 5. Open the sidebar and go into the `OAuth consent screen` menu item
-> **Setting up OAuth2**
-> 1. Select `External` on `User type`
-> 2. Fill out the required information *(name, email, dev contact)*
-> 3. Click `Add or remove scopes` *(see screenshot [below](#oauth2-scope-selection))*
-> - Here search for `calendar` and select `Google Calendar API`
-> - Now select `../auth/calendar.readonly` and `../auth/calendar.events` under the scopes
-> - Click `Update` to add the scopes to your OAuth2 screen
-> 4. Under test users enter your account email
->
-> Your OAuth2 screen is now set up
+   1. Select `External` on `User type`
+   2. Fill out the required information *(name, email, dev contact)*
+   3. Click `Add or remove scopes` *(see screenshot [below](#oauth2-scope-selection))*
+      - Here search for `calendar` and select `Google Calendar API`
+      - Now select `../auth/calendar.readonly` and `../auth/calendar.events` under the scopes
+      - Click `Update` to add the scopes to your OAuth2 screen
+   4. Under test users enter your account email
 6. Open the sidebar and go into the `Credentials` menu item
-7. Click `Create credentials` and create an `OAuth client ID`
-8. Select an App type of `Web application` and fill in the required information
-9. Add `https://developers.google.com/oauthplayground` as an authorized redirect URI
-10. Now past your Cliend ID and Secret into your `.env` file
-11. Go to the [OAuth 2 Playground](https://developers.google.com/oauthplayground/) and click the cog icon
-12. Select `Use your own OAuth credentials` and paste in your client ID and secret *(see [screenshot](#oauth2-playground-settings))*
-13. In the sidebar of the website scroll down until you find `Google Calendar API v3` and expand it
-14. Select the scopes `https://www.googleapis.com/auth/clanedar.readonly` and `https://www.googleapis.com/auth/clanedar.events` and click `Authorize APIs` *(see [screenshot](#oauth2-playground-scopes))*
-15. Fulfill the OAuth for your account
-16. Click `Exchange authorization code for tokens` and copy your refresh token to your `.env` file *(see [screenschot](#oauth2-playground-tokens-result))*
+   1. Click `Create credentials` and create an `OAuth client ID`
+   2. Select an App type of `Web application` and fill in the required information
+   3. Add `https://developers.google.com/oauthplayground` as an authorized redirect URI
+   4. Now past your Cliend ID and Secret into your `.env` file
+7. Go to the [OAuth 2 Playground](https://developers.google.com/oauthplayground/) and click the cog icon
+   1. Select `Use your own OAuth credentials` and paste in your client ID and secret *(see [screenshot](#oauth2-playground-settings))*
+   2. In the sidebar of the website scroll down until you find `Google Calendar API v3` and expand it
+   3. Select the scopes `https://www.googleapis.com/auth/clanedar.readonly` and `https://www.googleapis.com/auth/clanedar.events` and click `Authorize APIs` *(see [screenshot](#oauth2-playground-scopes))*
+   4. Fulfill the OAuth for your account
+   5. Click `Exchange authorization code for tokens` and copy your refresh token to your `.env` file *(see [screenschot](#oauth2-playground-tokens-result))*
 
 DONE!
 
