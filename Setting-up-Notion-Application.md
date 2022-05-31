@@ -4,10 +4,10 @@ Setting up the Notion Application is pretty straight forward.
 
 1. Go to the [Notion Developer Dashboard](https://www.notion.so/my-integrations) and create an application
 2. Fill out the required fields of the form *(required capabilities [below](#required-capabilities))*
-> **Important**<br />
-> A Notion Application can only bind to one workspace.<br />
-> You cannot change the workspace afterwards!<br />
-> Select the workspace you want to use `notion-gcal-sync` on on this screen
+   > **Important**<br />
+   > A Notion Application can only bind to one workspace.<br />
+   > You cannot change the workspace afterwards!<br />
+   > Select the workspace you want to use `notion-gcal-sync` on on this screen
 3. Now you can retrieve your token and paste it into your `.env` file
 4. Add your Notion Integration to your database(s) *(see [screenshot](#adding-your-integration))*
 
