@@ -1,3 +1,5 @@
+![header image](https://drive.google.com/uc?export=view&id=1AdFK_FE6VYt7GXo5NEYj2lnz4XeDaGNe)
+
 This is the wiki of the `notion-gcal-sync` project.<br />
 Here you will find all important information on setting the container up and configuring it.
 
