@@ -36,7 +36,7 @@ const dbs = {
   // add more dbs here if you need | follow the same schema as above
 }
 
-export default dbs
+module.exports = dbs
 ```
 
 #### Fields
@@ -70,7 +70,7 @@ const dbs = {
   },
 }
 
-export default dbs
+module.exports = dbs
 ```
 
 ---
@@ -88,6 +88,5 @@ const gcals = [
   // end gcal schema
   // add more gcals here if you need | follow the same schema as above
 ]
-
-export default gcals
+module.exports = gcals
 ```
