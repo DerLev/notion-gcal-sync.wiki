@@ -1,6 +1,7 @@
 ## notion-gcal-sync wiki
 
 - [Home](https://github.com/DerLev/notion-gcal-sync/wiki)
+- [Running the app](https://github.com/DerLev/notion-gcal-sync/wiki/Running-the-app)
 - [Google Calendar API setup](https://github.com/DerLev/notion-gcal-sync/wiki/Setting-up-Google-Calendar-API)
 - [Notion application setup](https://github.com/DerLev/notion-gcal-sync/wiki/Setting-up-Notion-Application)
 - [Configuration](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
