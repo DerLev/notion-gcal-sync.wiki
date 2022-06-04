@@ -51,7 +51,7 @@ export default dbs
 | `lastEdited`  | The last edited time field from Notion                              | last edited time | ✅        |
 | `gcalID`      | The field where Google Calendar IDs are stored                      | text             | ✅        |
 | `eventEnded`  | This field will get checked if the event lies in the past           | checkbox         | ✅        |
-| `additional`  | Additional fields for this database<br>see [Notion API Reference]() | any              |          |
+| `additional`  | Additional fields for this database<br>see [Custom Properties](https://github.com/DerLev/notion-gcal-sync/wiki/Custom-Properties) | any              |          |
 
 If a field is `nullable` this means that it's not required and can be disabled by replacing the string with `null`<br />
 *Example: disabling the meeting url*
