@@ -1,8 +1,3 @@
-Here are all the config files with explanaitions if needed.<br />
-You can just copy and paste them into your folder and configure the container.
-
----
-
 ### `.env`
 
 ```
