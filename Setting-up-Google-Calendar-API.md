@@ -26,7 +26,7 @@ The setup of the Google Calendars API is a bit more complicated than the Notion 
    4. Fulfill the OAuth for your account
    5. Click `Exchange authorization code for tokens` and copy your refresh token to your `.env` file *(see [screenschot](#oauth2-playground-tokens-result))*
 
-DONE!
+   DONE!
 
 ---
 
