@@ -14,7 +14,7 @@ Now you can follow these steps to run the app
 2. copy the `docker-compose.example.yml` into your `docker-compose.yml` file
 3. create the config files (`.env`, `dbs.js` & `gcal-sync.js`) in the directory where your `docker-compose.yml` is located
 4. copy the `.env.example` into your `.env` file and enter all your tokens and secrets
-5. configure the container in the `dbs.js` and `gcal-sync.js` files according to [these schemas](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
+5. configure the container in the `dbs.js` and `gcal-sync.js` files by following [these steps](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
 6. run `docker-compose up` or `docker compose up` to start the app and validate that everthing is working *(close app with `CTRL+C` or `⌘+C`)*
 7. run the app as a daemon with `docker-compose up -d` or `docker compose up -d`
 
@@ -32,7 +32,7 @@ Now you can follow these steps to run the app
 
 1. clone the respository to a directory on your machine
 2. create the `.env` file in the root of the repository, copy the `.env.example` to it and fill it with your tokens
-3. create a `config/` directory in the root of the repository, create the config files *(`dbs.js` & `gcal-sync.js`)* in it and configure the app by following [these schemas](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
+3. create a `config/` directory in the root of the repository, create the config files *(`dbs.js` & `gcal-sync.js`)* in it and configure the app by following [these steps](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
 4. install all needed packages by running `yarn`
 5. build the app with `yarn build`
 6. run the app with `yarn start`
