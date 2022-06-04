@@ -24,7 +24,7 @@ const gcals = [
   },
 ]
 
-export default gcals
+module.exports = gcals
 ```
 
 Here you can see that every custom prop has a head object which's key is a string with the property name and the value being the object that describes the property like above, following the [API Reference](https://developers.notion.com/reference/property-value-object). Typically you can omit the key's double quotes described in the reference, since the reference is describing JSON and not in-code JS.<br /><br />
