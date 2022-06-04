@@ -34,6 +34,7 @@ Now you can follow these steps to run the app
 2. create the `.env` file in the root of the repository, copy the `.env.example` to it and fill it with your tokens
 3. create a `config/` directory in the root of the repository, create the config files *(`dbs.js` & `gcal-sync.js`)* in it and configure the app by following [these schemas](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
 4. install all needed packages by running `yarn`
-5. run the app with `yarn start`
+5. build the app with `yarn build`
+6. run the app with `yarn start`
 
    DONE!
