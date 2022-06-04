@@ -11,14 +11,14 @@ Setting up the Notion Application is pretty straight forward.
 3. Now you can retrieve your token and paste it into your `.env` file
 4. Add your Notion Integration to your database(s) *(see [screenshot](#adding-your-integration))*
 
-DONE!
+   DONE!
 
 ### Copying the database id
 
 1. Go to databse and copy the link using the three dot menu
 2. From the link extract the id *(below)*
 
-DONE!
+   DONE!
 
 #### Extract the id
 
