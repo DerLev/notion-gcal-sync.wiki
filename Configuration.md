@@ -57,7 +57,6 @@ If a field is `nullable` this means that it's not required and can be disabled b
 *Example: disabling the meeting url*
 ```javascript
 const dbs = {
-  // start db schema
   'notion db id': {
     title: 'Title field name from notion',
     description: 'Description field name from notion',
@@ -84,7 +83,7 @@ const gcals = [
   {
     id: 'gcal id',
     notionDB: 'notion db id',
-    additional: {} // <-- add aditional fields for this GCal | see https://developers.notion.com/reference/property-value-object
+    additional: {} // <-- add aditional fields for this GCal | see https://github.com/DerLev/notion-gcal-sync/wiki/Custom-Properties
   },
   // end gcal schema
   // add more gcals here if you need | follow the same schema as above
