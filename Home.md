@@ -1,4 +1,4 @@
-![header image](https://drive.google.com/uc?export=view&id=143D58VwenqsjLYr7BKbQNtBfaxEP_g9F)
+[![header image](https://drive.google.com/uc?export=view&id=143D58VwenqsjLYr7BKbQNtBfaxEP_g9F)](https://github.com/DerLev/notion-gcal-sync/)
 
 This is the wiki of the `notion-gcal-sync` project.<br />
 Here you will find all important information on setting the container up and configuring it.
