@@ -41,12 +41,12 @@ ID: `9f2b23bd9bac4151a86ba89a86fade8a`
 - Update Content
 - Insert Content
 
-![capabilities](https://drive.google.com/uc?export=view&id=133o2U9XnulI7cIEDQ_bYxPV8eAufdstG)
+![capabilities](https://am3pap006files.storage.live.com/y4mOJOzP-PAgF7WCObJ3BIcQWPQRZggApMb2-drCzqOBb6nPbn9n3xyj9gLQQW3EoCGH1jZBAGzwKHdTqprK25CbMuxWHMZC_LG6jQVyILEJdrUanRdiHUOIFE3qGDNfx9E8QoJTjSZdrdD-J0SqJIexCcFVDKOzwfKOHkue-eTlM5q_ohuNfmoligFvMvvA661?width=908&height=510&cropmode=none)
 
 #### Adding your Integration
 
 Click on `Share` and on invite to add your integration to this page/database
 
-![share](https://drive.google.com/uc?export=view&id=134gIqbQMfMDMrvHRC3Q7TM3nqdEe2hTJ)
+![share](https://am3pap006files.storage.live.com/y4msMDznOG2e_vjJO-IXEyDpNISG3gTflMeWzIapWTXoEw30MZfuF_FGMy8hEiMmkSpBtsfgrWwMI6iDvWp9osZ51ka6HsXOqNu1H30zLyLi5Xe72bIGzqNZ4gESLVw2h44g1dKe6b6b68gJJuB6wiYkAthegaU-m-f29qWXNazxkOX15UrdYcaAEryBlC4MCac?width=840&height=270&cropmode=none)
 
-![invite](https://drive.google.com/uc?export=view&id=13EZ573QZASWQrQr-T-VXelyWLefadnWx)
+![invite](https://am3pap006files.storage.live.com/y4mW_N_-hj24Qtu6nWFPnyXtlgzD6fQW2ssRdW9aEqnMQvsNIM9jtPyI38iBLMcPEUUrbxV8ArvirczEkZk-Yf4Hs_sP_fdY8CUROdQrpp2E07YgaiKNQQ_9FAoCHj-VaeL0MHTwZECoeDcwVO_X2A_o6EKIo6Fok5xdP7FeL0-QkDDwHS2yyIlmDpiKskxykRg?width=889&height=1024&cropmode=none)
