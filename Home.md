@@ -1,9 +1,9 @@
-[![header image](https://drive.google.com/uc?export=view&id=143D58VwenqsjLYr7BKbQNtBfaxEP_g9F)](https://github.com/DerLev/notion-gcal-sync/)
+[![header image](https://am3pap006files.storage.live.com/y4mYi1FOnfOUa4DCZwKZLB2RAcp24_-J5bC8Nb9R1DB0iwxMsKmSL3CGAV2u7cMkZqq-yrd6Xi15QMnj6nF0CjiafoWPBq9mDo7p4fWG1hH3jT2p7aMr5ZGF1mM-FoOX-Pa6-vKdfj4XSbII62L4Rzm-JsfNkQ2WGhpvU7i-uR4oN8Vx0ssJ6o81GyV_gSkVSIX?width=1244&height=256&cropmode=none)](https://github.com/DerLev/notion-gcal-sync/)
 
 This is the wiki of the `notion-gcal-sync` project.<br />
 Here you will find all important information on setting the container up and configuring it.
 
-[![getting-started](https://drive.google.com/uc?export=view&id=145czVbAz0mkQfaesYOkh0bUbqQ7CGirf)](https://github.com/DerLev/notion-gcal-sync/wiki/Running-the-app)
+[![getting-started](https://derlev.github.io/svg-tags/derlev%20getting-started.svg)](https://github.com/DerLev/notion-gcal-sync/wiki/Running-the-app)
 
 # About
 
