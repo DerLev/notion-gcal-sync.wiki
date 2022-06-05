@@ -22,7 +22,6 @@ const dbs = {
     date: 'Date field name from notion',
     location: 'Location field name from notion',
     meetingURL: 'Meeting URL field name from notion',
-    lastEdited: 'Last edited field name from Notion',
     gcalID: 'GCal ID field name from Notion',
     eventEnded: 'Event ended field name from Notion',
     additional: {}
@@ -43,7 +42,6 @@ module.exports = dbs
 | `date`        | The start and end date of an event                                  | date             |          |
 | `location`    | The location of the event                                           | text             | ✅        |
 | `meetingURL`  | The URL of the Google Meet conference assigned to the event         | url              | ✅        |
-| `lastEdited`  | The last edited time field from Notion                              | last edited time | ✅        |
 | `gcalID`      | The field where Google Calendar IDs are stored                      | text             | ✅        |
 | `eventEnded`  | This field will get checked if the event lies in the past           | checkbox         | ✅        |
 | `additional`  | Additional fields for this database<br>see [Custom Properties](https://github.com/DerLev/notion-gcal-sync/wiki/Custom-Properties) | any              |          |
@@ -58,7 +56,6 @@ const dbs = {
     date: 'Date field name from notion',
     location: 'Location field name from notion',
     meetingURL: null,
-    lastEdited: 'Last edited',
     gcalID: 'GCal ID',
     eventEnded: 'Done',
     additional: {}
