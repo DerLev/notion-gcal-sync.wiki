@@ -34,28 +34,28 @@ The setup of the Google Calendars API is a bit more complicated than the Notion 
 
 #### Adding project
 
-![add project](https://drive.google.com/uc?export=view&id=13JcHfxfQjYAUBR-m5GRkmd0HTp6YjTiz)
+![add project](https://am3pap006files.storage.live.com/y4mET4YB1zmGJCegOJiLl1ZCPCCE61VV9vREdDoNUEzcO9sMPoXq--UrDmuFUNrzSRmjlzqVj_vmXzVA_UW_liKBHlPvZxM33FKW2t0tYXmVF9AgDrlpnSq_qGdLlyMn4kXU-hHg6n1hxutqVvTLP8zEhBHIJ42QtF2LNYSe4fQo6vuUahi0rggiVyIogeOnBlt?width=1024&height=747&cropmode=none)
 
 #### Notiofication panel after project creation
 
-![notifications](https://drive.google.com/uc?export=view&id=13L7rjZUZDbbxqWiYJW240ffwRCy5CnCn)
+![notifications](https://am3pap006files.storage.live.com/y4mGdd1QCCWmSlcbJ3QHNnpPbCr7wHkxsML3Hb5UjjDTdPPCcfjcKQmjFVcUq2Nmh2EsOHy4UTaJkuC6egizsu46H1kNio5AwzKRyJQCIxR5psnyiOuBri9dxVCS-notQwhaXYit2BKP1KjYMaQPfjvD18wzDMQBqlRy9jWliZq_yO5pdT_WhogccvfuXSwPHRV?width=771&height=1024&cropmode=none)
 
 #### Google Calendar API search result
 
-![search result](https://drive.google.com/uc?export=view&id=13V_SRtvEguUXT_JCLUMYzBIyeLVU5g9p)
+![search result](https://am3pap006files.storage.live.com/y4mx-UCSVL9F97gh8vwoX-9Zx3M2xd4nIbnJTdJYhDq1A7RH3hPzIZ_EEh4WZOLHGGr01P5oNf7Yx6XEDHryrr2HKJXn4RmtmUK0la6srnwm8nfnQ_fNyeXbrxv-LfPukKw3S-dG7EnxX6IyV4MqUwX1WN69xAsWOatxP-n7GpjTUtKI-6UFQt-sWkMYpEFsXRl?width=1024&height=151&cropmode=none)
 
 #### OAuth2 scope selection
 
-![scopes](https://drive.google.com/uc?export=view&id=13ng_-E-ixa_lY9NPVTSXpBslyRXw6Z75)
+![scopes](https://am3pap006files.storage.live.com/y4mUZZVXNPVfvSuJ2xbcSNzx_ulgrdnHMPVGDfOZlP3QtAGmeUS8aCdCXR3P3Q1xS8YdH0I4NUZ2psnJETxJxdiSfs1Fv__k4xeW2LhKRiK3Yrv3M_1a_3YRerZcPwfIqwu-iUH1R73qCSOTPFaApokhiOeJcaSgmEFr4m-j6YtBVG67enGW0nav-nMcnYZVe8G?width=836&height=1024&cropmode=none)
 
 #### OAuth2 Playground settings
 
-![settings](https://drive.google.com/uc?export=view&id=13r1szaEkpO7fMQmZN2yGNMhz0sOFOqF-)
+![settings](https://am3pap006files.storage.live.com/y4mSreOe6JPnw-ziyrmDOD4OlExUSenJ20vw_5PV9iFFhyoWf4t6PaHTnkneUfE1Qw6rdimWZ6tfgvhY1sI15H4vyjH7JRIV_eqh94pfJ06HgC4cqp0eqjIqPr1A7bN31R-5UX6mdgy2fbc3wr7PoycitGf5BEsjswebx3jPGU7Cfw-Cvzic0zNxJ43M_e6EWsq?width=833&height=1024&cropmode=none)
 
 #### OAuth2 Playground scopes
 
-![playground scopes](https://drive.google.com/uc?export=view&id=13rrD0Qe-BLvNgQOlslssreOTII_2pGmG)
+![playground scopes](https://am3pap006files.storage.live.com/y4m8fJAaLdrHP7LznYAYxsDbN485CrvfxxwHOL9W4mmt7hSx7GOBSVCZog_oRQs8f-w6SHnOInqaeUFF5inDFO3ff7wIQXfjPhcjQ8UV7pqj0ZwjsGKQQOUL-aopsuWvtpw-Objqia669asWEp7arwBv151-PdcGfDxuUjJf3PL70RQFZvecOABH4ev3onkdEfV?width=908&height=354&cropmode=none)
 
 #### OAuth2 Playground tokens result
 
-![tokens result](https://drive.google.com/uc?export=view&id=140lL1loVH-GV1mFeCTDH6Q8cq5De_3sC)
+![tokens result](https://am3pap006files.storage.live.com/y4mG94poBn9jMdUL3jDheXxpQr5aVpLDWiEaI9bDNlgsB7gaBH-HRo4wUsfu9GTs42i_oqkltToJ0Wg7FFZIihGkaSW21SJyVJoqecszZszKk_rMCLGPHgVVWpITr2mDmBSPuRxylCpBoOz6tlOs99IZtXsWfcCJYiLaZfySi_OFtova12LPLY9m9k52J3daOTC?width=980&height=672&cropmode=none)
