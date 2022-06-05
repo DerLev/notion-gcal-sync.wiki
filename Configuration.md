@@ -68,10 +68,9 @@ location: null
 | `description` | The event's description *(currently not correctly formatted)*                   | text             |
 | `location`    | The location the event takes place                                              | text             |
 | `meetingUrl`  | The url of the attached Google Meet meeting *(cannot be edited through Notion)* | url              |
-| `lastEdited`  | The time the event entry was last edited in Notion                              | last edited time |
 | `gcalID`      | The id of the Google Calendars event                                            | text             |
 | `eventEnded`  | Whether the event has ended                                                     | checkbox         |
 
 > **IMPORTANT**
 > 1. If your calendar has recurring events which occur in the timespan of under a year it is highly recommended to use the `gcalID` field
-> 2. If you want to sync the calendar both ways you'll need to configure the `lastEdited` field
+> 2. If you want to sync the calendar both ways you'll als need to configure the `gcalID` field
