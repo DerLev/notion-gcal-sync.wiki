@@ -24,7 +24,13 @@ const dbs = {
     meetingURL: 'Meeting URL field name from notion',
     gcalID: 'GCal ID field name from Notion',
     eventEnded: 'Event ended field name from Notion',
-    additional: {}
+    additional: {},
+    config: {
+      createEvents: {
+        enabled: true,
+        targetGCalId: 'GCal ID to create new events on',
+      },
+    }
   },
   // end db schema
   // add more dbs here if you need | follow the same schema as above
@@ -58,12 +64,27 @@ const dbs = {
     meetingURL: null,
     gcalID: 'GCal ID',
     eventEnded: 'Done',
-    additional: {}
+    additional: {},
+    config: {
+      createEvents: {
+        enabled: true,
+        targetGCalId: 'primary',
+      },
+    }
   },
 }
 
 module.exports = dbs
 ```
+
+#### Config
+
+You can configure certain features for each Notion database. They all usually have a key in them called `enabled`. This key will determine whether the feature is active or not.<br />
+Additional keys for features are listed below.
+
+##### `createEvents`: Add events created on Notion to a Google Calendar
+
+- `targetGCalId` is the id of the Google Calendar where newly created events from Notion should be added
 
 ---
 
