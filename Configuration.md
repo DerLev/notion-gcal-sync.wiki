@@ -40,7 +40,7 @@ Most of the configuration options require you to put the name of the property in
 title: 'Title'
 ```
 
-![example screenshot](https://drive.google.com/uc?export=view&id=14D4sVUSul4yyNyjvuxIk70WjbtVopSkn)
+![example screenshot](https://am3pap006files.storage.live.com/y4mu2QbKHdXlX7CP_w1mMxYIHKGWbxlE5SxiDYPaJ7QGddr1t980r1SrsCixiPasHx_5uZA-varyhefLUQprFmG7Ow3nS0k-3X_Ej6NNzgliquXilgIBqQ2L0ZnDWtxQYBvM-upKrDQUCsP0rCIrRDEXPcwH8NV4gy2XG1UNX7mOCBlKa_M1vEKfmC9qSFNp7ei?width=332&height=142&cropmode=none)
 
 #### Required
 
