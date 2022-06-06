@@ -7,3 +7,4 @@
 - [Configuration](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration)
    - [Configuration files](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration-files)
    - [Custom Properties](https://github.com/DerLev/notion-gcal-sync/wiki/Custom-Properties)
+- [Limitations](https://github.com/DerLev/notion-gcal-sync/wiki/Limitations)
