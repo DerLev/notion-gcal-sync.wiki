@@ -2,6 +2,7 @@ To configure the app, you'll first need to create the [config files]() and fill 
 Then you can follow these steps
 
 1. put all your tokens into your [`.env`](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration-files#env) file
+   - you'll also need to set a timezone *(e.g. `Europe/Berlin` | [TZ database](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List))* and a sync interval *(min: 1 | max: 1439)* here
 2. get your Notion database id(s) *([read here](https://github.com/DerLev/notion-gcal-sync/wiki/Setting-up-Notion-Application#copying-the-database-id))*
 3. fillout your [`dbs.js`](https://github.com/DerLev/notion-gcal-sync/wiki/Configuration-files#dbsjs) file with your database id(s) according to the schema
    > more info on the fields config below
