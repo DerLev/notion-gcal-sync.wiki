@@ -12,6 +12,10 @@ It will use your Google Calendar as the source of truth and sync updates from No
 
 You can also [read more about the limitations](https://github.com/DerLev/notion-gcal-sync/wiki/Limitations).
 
+### Reasons on why I created this app
+
+Since I like to use Notion as a planner for my To-Dos and homework assignments - *because I'm still a student* - and Google Calendars for arranging appointments and getting notified about them, I thought: Why not bring those two awesome tools together. Thats when I began searching for a solution. But every solution I found was either a paid subscription model and not self-hosted or it didn't suit my needs. So I began sitting in front of my computer and started coding a Docker container that fits those needs. I'm also still exploring the world of maintaining an open-source project. If you do have any improvements to the code or new features don't hesitate to submit a pull request.
+
 # License
 
 This little NodeJS app is published under the [MIT License](https://opensource.org/licenses/MIT) which gives others the right to alter the code and use it in their own projects. The license explicitly describes that the underlying code is provided "as is" and has no warranty of any kind.
