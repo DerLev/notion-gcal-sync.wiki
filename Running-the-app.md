@@ -1,6 +1,10 @@
 To run the app you first need to take the type of running the app into consideration.<br />
 You can either run the app through a Docker container *or* you can run it directly with NodeJS and Yarn installed on your machine.
 
+> ### Note
+> Due to the way how Google works an OAuth App that is in testing mode can only give out refresh tokens that expire after 7 days.
+> I'm planning to solve this problem by making it easier to generate OAuth tokens directly through the container.
+
 ## Docker
 
 To run the app using Docker first follow these steps to generate your tokens, keys and secrets
